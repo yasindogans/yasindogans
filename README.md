@@ -20,11 +20,6 @@
 ### Seçili çalışmalar
 
 <p>
-  <a href="https://github.com/yasindogans/questpm"><img align="left" width="54" src="./assets/questpm.webp" alt=""><strong>QuestPM ↗</strong></a><br>
-  Beş görevden oluşan bir proje yönetimi simülasyonu geliştirdim. Geciken bir yazılım projesini kurtarmak için kapsamı belirliyor, riskleri değerlendiriyor ve ekibi yönlendiriyorsun.
-</p>
-
-<p>
   <a href="https://yasindogan.com/#projects"><img align="left" width="54" src="./assets/techcamp.webp" alt=""><strong>TechCamp ↗</strong></a><br>
   Başvurudan mezuniyete kadar tüm adımları tek bir sistemde topladım. Ekibimiz bu sistemde <strong>60.000’den fazla başvuruyu</strong> ve <strong>4.000’den fazla öğrencinin</strong> eğitim sürecini yönetti.
 </p>
