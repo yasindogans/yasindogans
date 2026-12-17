@@ -29,15 +29,19 @@
   Kullanıcılar ödeme yapabilmek için ekibin bazı işlemleri elle tamamlamasını bekliyordu. Bu adımları otomatikleştirince ödemeyi tamamlayanların oranı <strong>%33 arttı</strong>.
 </p>
 
+### Kullandığım araçlar ve yöntemler
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="./assets/tools-mobile-dark.webp">
+    <source media="(max-width: 520px)" srcset="./assets/tools-mobile-light.webp">
+    <source media="(max-width: 1099px) and (prefers-color-scheme: dark)" srcset="./assets/tools-tablet-dark.webp">
+    <source media="(max-width: 1099px)" srcset="./assets/tools-tablet-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.webp">
+    <img src="./assets/tools-light.webp" width="100%" alt="Ürün ve iş analizi · Jira, Figma, ürün keşfi, gereksinim analizi, kullanıcı hikâyeleri, BPMN, UML. Veri ve test · SQL, Python, Postman, dönüşüm hunisi analizi, kullanıcı kabul testleri (UAT). Geliştirme · JavaScript, React, Node.js, PHP, Docker, Git, CI/CD.">
+  </picture>
+</p>
+
 ### Şu sıralar
 
 Ürün analitiği, API entegrasyonları ve yapay zekâ destekli otomasyon üzerine çalışıyorum. Bir ürün fikrini konuşmak ya da birlikte bir şeyler geliştirmek istersen [bana yazabilirsin](mailto:b.yasindogans@gmail.com).
-
-<details>
-  <summary><strong>Kullandığım araçlar ve yöntemler</strong></summary>
-
-- **Ürün ve iş analizi** · Ürün keşfi, gereksinim analizi, kullanıcı hikâyeleri, BPMN, UML, Jira, Figma
-- **Veri ve test** · SQL, Python, dönüşüm hunisi analizi, Postman, kullanıcı kabul testleri (UAT)
-- **Geliştirme** · JavaScript, React, Node.js, PHP, Docker, Git, CI/CD
-
-</details>
